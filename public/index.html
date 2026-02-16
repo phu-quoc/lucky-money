@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bốc lì xì</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>🧧 Bảng lì xì</h1>
+
+    <input id="name" placeholder="Nhập tên" />
+    <button onclick="draw()">Bốc số</button>
+
+    <h2 id="result"></h2>
+    <h3 id="msg"></h3>
+
+    <div class="layout">
+      <div class="left">
+        <div id="grid" class="grid"></div>
+      </div>
+
+      <div class="right">
+        <h3>🎉 Người đã bốc</h3>
+        <div id="players"></div>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+  </body>
+</html>

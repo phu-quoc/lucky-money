@@ -1,0 +1,16 @@
+{
+  "name": "lixi-random-server",
+  "version": "1.0.0",
+  "description": "Game web server bốc số lì xì ngẫu nhiên",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1",
+    "socket.io": "^4.8.3"
+  }
+}
