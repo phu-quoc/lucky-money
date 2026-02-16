@@ -256,3 +256,14 @@ function adminReset() {
 
   socket.emit("adminReset", { pass, config });
 }
+
+function switchQuiz(set) {
+  socket.emit("switchQuizSet", {
+    pass: adminPassCache,
+    set,
+  });
+}
+
+socket.on("quizSetChanged", (set) => {
+  document.getElementById("quizStatus").innerText = "📚 Bộ câu hỏi: " + set;
+});
