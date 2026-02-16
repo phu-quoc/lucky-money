@@ -25,6 +25,52 @@
         <div id="players"></div>
       </div>
     </div>
+    <div id="quizBox"></div>
+
+    <hr />
+
+    <h3>🔐 Admin</h3>
+
+    <button onclick="openAdmin()">⚙ Admin</button>
+
+    <div id="adminPopup" class="popup hidden">
+      <div class="popupBox">
+        <h3>Admin</h3>
+
+        <input id="adminPass" type="password" placeholder="Mật khẩu" />
+
+        <button onclick="verifyAdmin()">Xác nhận</button>
+
+        <div id="adminPanel" class="hidden">
+          <hr />
+
+          <button onclick="toggleVIP()">🔥 VIP MODE</button>
+          <div id="vipStatus"></div>
+
+          <br /><br />
+
+          100k: <input id="k100" type="number" value="1" /><br />
+          50k: <input id="k50" type="number" value="1" /><br />
+          20k: <input id="k20" type="number" value="15" /><br />
+          10k: <input id="k10" type="number" value="15" /><br />
+
+          <br />
+
+          <button onclick="resetGame()">🔄 Reset</button>
+        </div>
+
+        <br />
+        <button onclick="closeAdmin()">Đóng</button>
+      </div>
+    </div>
+
+    <div id="quizModal" class="modal">
+      <div class="modal-content">
+        <h3 id="quizQ"></h3>
+
+        <div id="quizChoices"></div>
+      </div>
+    </div>
 
     <script src="/socket.io/socket.io.js"></script>
     <script src="client.js"></script>

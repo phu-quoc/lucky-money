@@ -68,3 +68,55 @@ flex-direction:column;
 }
 
 }
+
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.6);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.modal-content{
+background:white;
+padding:20px;
+border-radius:12px;
+width:90%;
+max-width:400px;
+text-align:center;
+animation:pop .2s ease;
+}
+
+@keyframes pop{
+from{transform:scale(.8);opacity:0}
+to{transform:scale(1);opacity:1}
+}
+
+.modal button{
+display:block;
+width:100%;
+margin:6px 0;
+padding:10px;
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.popupBox {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  width:300px;
+}
+
+.hidden {
+  display:none;
+}
